@@ -1,0 +1,221 @@
+/* ================================
+   MIDNIGHT CELEBRATION
+================================ */
+
+.midnight-overlay[hidden] {
+    display: none !important;
+}
+
+.midnight-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 25px;
+    background:
+        radial-gradient(ellipse at 50% 45%, rgba(105, 61, 150, 0.35), transparent 55%),
+        linear-gradient(135deg, #090511, #160b27 55%, #090511);
+    animation: midnightFadeIn 1.5s ease forwards;
+}
+
+#fireworksCanvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.midnight-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    color: #fff8ff;
+    animation: midnightContentReveal 1.8s ease both;
+}
+
+.midnight-eyebrow {
+    margin-bottom: 22px;
+    color: #d9bafc;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+
+.midnight-sparkle {
+    margin-bottom: 12px;
+    color: #f8d9a0;
+    font-size: clamp(35px, 7vw, 65px);
+    animation: sparklePulse 2s ease-in-out infinite;
+}
+
+.midnight-title {
+    margin: 0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 9vw, 88px);
+    font-weight: 400;
+    line-height: 1.15;
+    text-shadow: 0 0 35px rgba(210, 160, 255, 0.5);
+}
+
+.midnight-title span {
+    display: block;
+    color: #e5c5ff;
+    font-style: italic;
+}
+
+.midnight-subtitle {
+    max-width: 540px;
+    margin: 25px auto 0;
+    color: #e4d7ef;
+    font-size: clamp(14px, 2.5vw, 17px);
+    line-height: 1.9;
+}
+
+.midnight-divider {
+    width: 100px;
+    height: 1px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #e5c5ff,
+        transparent
+    );
+}
+
+.midnight-message {
+    max-width: 560px;
+    margin: 0 auto;
+    color: #f3e9fa;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(17px, 3vw, 22px);
+    font-style: italic;
+    line-height: 1.9;
+}
+
+.midnight-signature {
+    display: block;
+    margin-top: 30px;
+    color: #e9c5ff;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.midnight-close {
+    margin-top: 38px;
+    padding: 13px 28px;
+    border: 1px solid rgba(231, 201, 255, 0.5);
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff8ff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.midnight-close:hover {
+    background: rgba(205, 164, 245, 0.2);
+    border-color: #e5c5ff;
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(205, 164, 245, 0.2);
+}
+
+.floating-midnight-heart {
+    position: absolute;
+    z-index: 1;
+    bottom: -50px;
+    color: rgba(230, 190, 255, 0.65);
+    pointer-events: none;
+    animation: heartFloat linear forwards;
+}
+
+@keyframes midnightFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes midnightContentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes sparklePulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 1;
+        text-shadow: 0 0 30px #f8d9a0;
+    }
+}
+
+@keyframes heartFloat {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.8;
+    }
+    85% {
+        opacity: 0.6;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .midnight-overlay {
+        padding: 20px;
+    }
+
+    .midnight-eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .midnight-subtitle {
+        line-height: 1.7;
+    }
+
+    .midnight-divider {
+        margin: 23px auto;
+    }
+
+    .midnight-close {
+        margin-top: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .midnight-overlay *,
+    .midnight-overlay *::before,
+    .midnight-overlay *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

@@ -1,0 +1,559 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Universe Called Khushi 💜</title>
+
+    <meta name="description" content="A little universe made with love, just for Shree.">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- MIDNIGHT CELEBRATION CSS -->
+    <link rel="stylesheet" href="css/midnight-celebration.css">
+
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+
+    <div class="stars" id="stars"></div>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+
+    <!-- OPENING SCREEN -->
+
+    <main class="welcome-screen" id="welcomeScreen">
+
+        <div class="moon">☾</div>
+
+        <div class="welcome-content">
+
+            <p class="eyebrow">
+                A LITTLE SOMETHING FOR YOU
+            </p>
+
+            <h1 class="main-title">
+                Hey, <span>Shree</span>
+            </h1>
+
+            <p class="subtitle">
+                Somewhere in this endless universe,
+                <br>
+                there's a little world made just for you.
+            </p>
+
+            <div class="envelope-wrapper" id="envelope">
+
+                <div class="envelope">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter">
+                        <span>♡</span>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="heart-seal">♥</div>
+
+                </div>
+
+            </div>
+
+            <p class="envelope-hint">
+                A little letter is waiting for you...
+            </p>
+
+            <button class="open-button" id="openButton" type="button">
+                Open your surprise <span>♡</span>
+            </button>
+
+            <p class="signature">
+                Made with love, by Chotu.
+            </p>
+
+        </div>
+
+        <div class="bottom-decoration">
+            ✦ &nbsp; 31 December 2026 &nbsp; ✦
+        </div>
+
+    </main>
+
+
+    <!-- LOVE NOTES AND SURPRISES SECTION -->
+
+    <section class="next-screen" id="nextScreen">
+
+        <div class="next-content">
+
+            <p class="eyebrow">
+                A FEW THINGS FROM MY HEART
+            </p>
+
+            <h2>
+                Little notes, <span>just for you.</span>
+            </h2>
+
+            <p class="notes-intro">
+                I have a few things I don't say enough.
+                Pick an envelope, Shree. ♡
+            </p>
+
+
+            <!-- LOVE NOTE CARDS -->
+
+            <div class="notes-container">
+
+                <div class="note-card"
+                    data-message="Your smile has this unfair ability to make even my worst days better. Never stop smiling, Shree. ♡">
+
+                    <div class="note-envelope">💌</div>
+                    <p>A little reminder</p>
+
+                </div>
+
+
+                <div class="note-card"
+                    data-message="If I had to choose my favourite notification, it would always be your name lighting up my screen. 🙈">
+
+                    <div class="note-envelope">💌</div>
+                    <p>Something I adore</p>
+
+                </div>
+
+
+                <div class="note-card"
+                    data-message="You make ordinary moments feel special. And honestly, that's one of my favourite things about you.">
+
+                    <div class="note-envelope">💌</div>
+                    <p>A tiny confession</p>
+
+                </div>
+
+
+                <div class="note-card"
+                    data-message="I hope 2027 gives you a million reasons to smile. And I hope I get to be one of them. 💗">
+
+                    <div class="note-envelope">💌</div>
+                    <p>A wish for you</p>
+
+                </div>
+
+
+                <div class="note-card"
+                    data-message="You deserve all the love, happiness and beautiful little surprises this universe has to offer.">
+
+                    <div class="note-envelope">💌</div>
+                    <p>Never forget this</p>
+
+                </div>
+
+
+                <div class="note-card"
+                    data-message="No matter how many years pass, I hope we never run out of silly conversations, laughter and reasons to choose each other.">
+
+                    <div class="note-envelope">💌</div>
+                    <p>One last thing</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- MORE SURPRISES BUTTON -->
+
+            <div class="more-surprise">
+
+                <p>
+                    Thought that was all?
+                    <br>
+                    Not even close, Shree. ♡
+                </p>
+
+                <button
+                    id="moreButton"
+                    class="more-button"
+                    type="button">
+
+                    There's more for you... ✨
+
+                </button>
+
+            </div>
+
+
+            <!-- COMPLIMENT MACHINE -->
+
+            <section
+                id="complimentSection"
+                class="compliment-section">
+
+                <div class="gift-box">
+                    🎁
+                </div>
+
+                <p class="eyebrow">
+                    A BOX FULL OF AFFECTION
+                </p>
+
+                <h2>
+                    A Little Box of <span>Love.</span>
+                </h2>
+
+                <p class="compliment-intro">
+                    Because one surprise was never going to be enough.
+                    Here's a little reminder of how special you are to me.
+                </p>
+
+                <div class="compliment-card">
+
+                    <p id="complimentText">
+                        Ready for a little dose of love, Shree? 💗
+                    </p>
+
+                </div>
+
+                <button
+                    id="complimentButton"
+                    class="compliment-button"
+                    type="button">
+
+                    Tell me something sweet 💗
+
+                </button>
+
+                <p
+                    id="complimentCounter"
+                    class="compliment-counter">
+
+                    Your little surprises are waiting...
+
+                </p>
+
+                <div
+                    id="finalCompliment"
+                    class="final-compliment">
+
+                    <div class="final-heart">
+                        💜
+                    </div>
+
+                    <h3>
+                        And one last thing, Shree...
+                    </h3>
+
+                    <p>
+                        Out of all the beautiful things this universe has,
+                        I'm still happiest that it gave me you.
+
+                        Here's to another year of us, more laughter,
+                        more memories, more silly moments and endless love.
+
+                        I hope 2027 is as beautiful as your heart.
+                    </p>
+
+                    <span>
+                        Forever yours,
+                        <br>
+                        Chotu. ❤️
+                    </span>
+
+                </div>
+
+            </section>
+
+
+            <!-- MEMORY LANE -->
+
+            <section class="memory-section" id="memoryLane">
+
+                <p class="eyebrow">
+                    LITTLE MOMENTS, BIG MEMORIES
+                </p>
+
+                <h2 class="memory-heading">
+                    My favourite memories <span>with you.</span>
+                </h2>
+
+                <p class="memory-intro">
+                    A few little snapshots of us, Shree.
+                    Somehow, even the simplest moments become special with you. ♡
+                </p>
+
+                <div class="memory-gallery">
+
+                    <figure class="memory-card">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-1.jpg"
+                                alt="A favourite memory together, photo one"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-1.jpg here ♡</div>
+                        </div>
+                        <figcaption>One of those moments I wish I could pause. ♡</figcaption>
+                    </figure>
+
+
+                    <figure class="memory-card memory-card-offset">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-2.jpg"
+                                alt="A favourite memory together, photo two"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-2.jpg here ♡</div>
+                        </div>
+                        <figcaption>Just you, me, and a moment worth keeping.</figcaption>
+                    </figure>
+
+
+                    <figure class="memory-card">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-3.jpg"
+                                alt="A favourite memory together, photo three"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-3.jpg here ♡</div>
+                        </div>
+                        <figcaption>A little memory that still makes me smile. 💜</figcaption>
+                    </figure>
+
+
+                    <figure class="memory-card memory-card-offset">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-4.jpg"
+                                alt="A favourite memory together, photo four"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-4.jpg here ♡</div>
+                        </div>
+                        <figcaption>I'd choose this kind of day with you, every time.</figcaption>
+                    </figure>
+
+
+                    <figure class="memory-card">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-5.jpg"
+                                alt="A favourite memory together, photo five"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-5.jpg here ♡</div>
+                        </div>
+                        <figcaption>Proof that the little things are the big things.</figcaption>
+                    </figure>
+
+
+                    <figure class="memory-card memory-card-offset">
+                        <div class="memory-photo">
+                            <img src="assets/images/memory-6.jpg"
+                                alt="A favourite memory together, photo six"
+                                loading="lazy">
+                            <div class="photo-fallback">Add memory-6.jpg here ♡</div>
+                        </div>
+                        <figcaption>And somehow, my favourite part is still you.</figcaption>
+                    </figure>
+
+                </div>
+
+                <p class="memory-ending">
+                    And we're still making memories...
+                    <span>Here's to all the ones waiting for us. 💗</span>
+                </p>
+
+            </section>
+
+
+            <!-- NEW YEAR COUNTDOWN -->
+
+            <section class="countdown-section" id="newYearCountdown">
+
+                <p class="eyebrow">
+                    A NEW CHAPTER IS ALMOST HERE
+                </p>
+
+                <h2 class="countdown-heading">
+                    Until our next <span>little adventure.</span>
+                </h2>
+
+                <p class="countdown-intro">
+                    A brand-new year, a thousand new memories,
+                    and so many more reasons to choose you. ♡
+                </p>
+
+                <div class="countdown-grid"
+                    aria-label="Time remaining until New Year 2027">
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownDays">00</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownHours">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownMinutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdownSeconds">00</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+
+                </div>
+
+                <p class="countdown-date">
+                    ✦ &nbsp; 1 January 2027 · 12:00 AM IST &nbsp; ✦
+                </p>
+
+                <div
+                    class="new-year-message"
+                    id="newYearMessage"
+                    aria-live="polite">
+
+                    <div class="new-year-sparkle">
+                        ✨
+                    </div>
+
+                    <h3>
+                        Happy New Year, Shree! 💜
+                    </h3>
+
+                    <p>
+                        Another year, another chance to make beautiful memories
+                        with you. Whatever 2027 brings, I hope we face it with
+                        the same love, laughter and little madness.
+                    </p>
+
+                    <span>
+                        Here's to us. Always. — Chotu ❤️
+                    </span>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOVE NOTE POPUP -->
+    <!-- IMPORTANT: This is now OUTSIDE nextScreen -->
+
+    <div class="message-popup" id="messagePopup">
+
+        <div class="popup-content">
+
+            <button
+                id="closePopup"
+                class="close-popup"
+                type="button"
+                aria-label="Close message">
+
+                ×
+
+            </button>
+
+            <div class="popup-heart">
+                ♡
+            </div>
+
+            <p id="messageText"></p>
+
+            <span>
+                With love, Chotu 💜
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         MIDNIGHT CELEBRATION OVERLAY
+    ================================== -->
+
+    <section
+        class="midnight-overlay"
+        id="midnightOverlay"
+        hidden
+        aria-label="New Year midnight celebration">
+
+        <canvas id="fireworksCanvas"></canvas>
+
+        <div class="midnight-content">
+
+            <p class="midnight-eyebrow">
+                A NEW CHAPTER BEGINS
+            </p>
+
+            <div class="midnight-sparkle">
+                ✨
+            </div>
+
+            <h1 class="midnight-title">
+                Happy New Year,
+                <span>Shree! 💜</span>
+            </h1>
+
+            <p class="midnight-subtitle">
+                365 new days. 365 new chances to laugh, dream,
+                grow and create beautiful memories together.
+            </p>
+
+            <div class="midnight-divider"></div>
+
+            <p class="midnight-message">
+                If there's one thing I want to carry into every new year,
+                it's you. Thank you for being my favourite part of this universe.
+                Let's make 2027 unforgettable. ❤️
+            </p>
+
+            <span class="midnight-signature">
+                All my love, Chotu.
+            </span>
+
+            <br>
+
+            <button
+                class="midnight-close"
+                id="closeMidnight"
+                type="button">
+
+                Keep this moment in my heart ♡
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- JAVASCRIPT FILES -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/animations.js"></script>
+
+    <script src="js/surprises.js"></script>
+
+    <script src="js/midnight-celebration.js"></script>
+
+</body>
+
+</html>
